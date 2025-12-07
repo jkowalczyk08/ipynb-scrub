@@ -1,0 +1,18 @@
+[project]
+name = "ipynb-scrub"
+version = "0.1.0"
+description = "A CLI tool to remove code cells from Jupyter notebooks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "nbformat>=5.10.4",
+    "typer[all]>=0.20.0",
+]
+
+[project.scripts]
+nb-scrub = "main:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+]
